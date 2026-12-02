@@ -11,10 +11,10 @@ Terminal or Command Prompt
 Usage
 Compile:
 
-javac Program4.java
+javac Hotdog.java
 
 Run:
 
-java Program4
+java Hotdog
 
 The program will print all 128 possible hot dog combinations along with their prices.
