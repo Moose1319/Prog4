@@ -9,9 +9,6 @@ Java JDK 17 or newer
 Git
 Terminal or Command Prompt
 Usage
-Compile:
-
-javac Hotdog.java
 
 Run:
 
