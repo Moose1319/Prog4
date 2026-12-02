@@ -1,7 +1,6 @@
 Hot Dog Menu Generator
 Description
 This Java program generates every possible hot dog topping combination for Bratty Buns Hot Dog Stand and calculates the corresponding price for each menu item.
-
 The program uses binary counting to represent whether a topping is present or absent.
 
 Requirements
