@@ -83,5 +83,9 @@ public class Hotdog {
         // Return total combinations
         return count;
     }
-    
+    public static void main( String [ ] args ) {
+      Hotdog obj = new Hotdog( );
+      long count = obj.printMenu( );
+      assert count == 128;
+   }
 }
